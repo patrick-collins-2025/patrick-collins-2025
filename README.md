@@ -2,7 +2,7 @@
 I'm a full-stack web developer based in Tāmaki Makaurau. I've got hands on experience with Typescript, React.js, Python, and GDScript (the [Godot game engine](https://godotengine.org/) language). I love creating fun and responsive video games and web applications.
 
 ## ✨ About Me ✨
-I recently completed a 15 week, 800+ hour, full stack web development boot camp at Dev Academy Aotearoa, where I learnt to modern web development with agile methodologies, as well as getting experience working in teams creating new projects every week. When I'm not coding I love playing board games, reading sci-fi, and skiing.
+I recently completed a 15 week, 800+ hour, full stack web development boot camp at Dev Academy Aotearoa, where I learnt to modern web development with agile methodologies, as well as getting experience working in teams creating new projects every week. When I'm not coding I love playing board games, reading sci-fi books, and skiing.
 
 ## 🌟 Projects 🌟
 #### Curately
@@ -22,6 +22,6 @@ I recently completed a 15 week, 800+ hour, full stack web development boot camp 
 ### 📫 Get In Touch 📫
 - [LinkedIn](https://www.linkedin.com/in/patrick-collins-b47974393/)
 - [GitHub](https://github.com/patrick-collins-2025)
-- [Itch.io](/)
-- [Portfolio](/)
+<!--- [Itch.io](/)
+- [Portfolio](/) -->
 
